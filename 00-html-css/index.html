@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VisorDeRiesgos es una aplicación web para analizar riesgos ambientales a partir de datos climáticos y geográficos, diseñada para apoyar la toma de decisiones técnicas.">
+    <meta name="keywords" content="VisorDeRiesgos, riesgos ambientales, datos climáticos, datos geográficos, toma de decisiones técnicas">
+    <title>VisorDeRiesgos - Modo Técnico</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="header-left">
+            <div class="logo">@</div>
+            <div class="header-title">
+                <h1>Visor de Riesgos</h1>
+                <h5>Modo Técnico</h5>
+            </div>
+        </div>
+        <div class="profile-icon"></div>
+    </header>
+
+    <section class="search-section">
+        <div class="search-container">
+            <input type="text" class="search-input" placeholder="Buscar coordenadas o ciudad...">
+            <div class="location-icon"></div>
+        </div>
+    </section>
+
+    <main>
+        <!-- Ubicación Seleccionada -->
+        <section class="location-section">
+            <h2 class="section-title">Ubicación Seleccionada</h2>
+            <div class="map-container">
+                <div class="live-badge">EN VIVO</div>
+                <div class="map-placeholder">
+                    <div style="font-size: 12px; color: #888;">Santiago, RM</div>
+                    <div style="font-size: 10px; color: #666; margin-top: 5px;">Pudahuel • Lo Besa • Patronato</div>
+                </div>
+            </div>
+            <div class="location-info">
+                <div class="location-details">
+                    <h3>Santiago, RM</h3>
+                    <div class="coordinates">
+                        <span>LAT: -33.4489</span>
+                        <span>LON: -70.6693</span>
+                    </div>
+                    <div class="update-time">Actualizado: 14:32 PM</div>
+                </div>
+                <button class="view-details-btn">VER DETALLES →</button>
+            </div>
+        </section>
+
+        <!-- Telemetría Ambiental -->
+        <section>
+            <h2 class="section-title">Telemetría Ambiental</h2>
+            <div class="telemetry-grid">
+                <div class="telemetry-card">
+                    <div class="telemetry-header">
+                        <div class="telemetry-icon">🌡️</div>
+                        <span class="telemetry-label">Temperatura</span>
+                    </div>
+                    <div class="telemetry-value">28°C</div>
+                    <div class="telemetry-comparison">+2° vs ayer</div>
+                </div>
+
+                <div class="telemetry-card">
+                    <div class="telemetry-header">
+                        <div class="telemetry-icon">💧</div>
+                        <span class="telemetry-label">Humedad</span>
+                    </div>
+                    <div class="telemetry-value">42%</div>
+                    <div class="humidity-bar">
+                        <div class="humidity-fill"></div>
+                    </div>
+                </div>
+
+                <div class="telemetry-card">
+                    <div class="telemetry-header">
+                        <div class="telemetry-icon">💨</div>
+                        <span class="telemetry-label">Viento</span>
+                    </div>
+                    <div class="telemetry-value">14 km/h <span class="wind-direction">↖</span></div>
+                    <div style="font-size: 11px; color: #888; margin-top: 5px;">NO</div>
+                </div>
+
+                <div class="telemetry-card">
+                    <div class="telemetry-header">
+                        <div class="telemetry-icon">☀️</div>
+                        <span class="telemetry-label">Índice UV</span>
+                    </div>
+                    <div class="telemetry-value">8.5 <span class="uv-badge">Muy Alto</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Alertas Activas -->
+        <section class="alerts-section">
+            <div class="alerts-header">
+                <h2 class="section-title">Alertas Activas</h2>
+                <span class="new-alerts">3 Nuevas</span>
+            </div>
+
+            <div class="alert-card">
+                <div class="alert-icon fire">🔥</div>
+                <div class="alert-content">
+                    <span class="alert-status">CRÍTICO</span>
+                    <div class="alert-description">Condiciones de sequedad extrema y vientos fuertes detectados en el sector norte....</div>
+                </div>
+            </div>
+
+            <div class="alert-card">
+                <div class="alert-icon air">😷</div>
+                <div class="alert-content">
+                    <span class="alert-status">REGULAR</span>
+                    <div class="alert-description">Niveles de MP2.5 en aumento. Se recomienda uso de mascarilla para personal sensible.</div>
+                </div>
+            </div>
+
+            <div class="alert-card">
+                <div class="alert-icon flood">🏠</div>
+                <div class="alert-content">
+                    <span class="alert-status">BAJO</span>
+                    <div class="alert-description">Precipitaciones nulas en los últimos 7 días. Suelo estable.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resumen Operativo -->
+        <section class="operational-summary">
+            <div class="summary-header">
+                <h2 class="section-title" style="margin: 0;">Resumen Operativo</h2>
+                <div class="chart-icon">📊</div>
+            </div>
+            <div class="progress-container">
+                <div class="circular-progress">
+                    <svg class="progress-ring" viewBox="0 0 80 80">
+                        <circle class="progress-ring-circle" cx="40" cy="40" r="36"></circle>
+                    </svg>
+                    <div class="progress-text">75%</div>
+                </div>
+                <div class="progress-info">
+                    <h3>Índice de Riesgo General</h3>
+                    <div class="risk-level">ALTO</div>
+                    <div class="time">Calculado hace 5 min</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recomendaciones -->
+        <section class="recommendations-section">
+            <h2 class="section-title">Recomendaciones</h2>
+            <div class="recommendation-item">
+                <div class="check-icon"></div>
+                <div class="recommendation-text">Suspender trabajos en altura por ráfagas de viento.</div>
+            </div>
+            <div class="recommendation-item">
+                <div class="check-icon"></div>
+                <div class="recommendation-text">Hidratación obligatoria cada 30 minutos.</div>
+            </div>
+            <div class="recommendation-item">
+                <div class="check-icon"></div>
+                <div class="recommendation-text">Reportar focos de humo inmediatamente.</div>
+            </div>
+        </section>
+
+        <!-- Botón Exportar -->
+        <button class="export-button">Exportar Reporte PDF</button>
+    </main>
+
+    <!-- Navegación Inferior -->
+    <nav>
+        <a href="#" class="active">Panel</a>
+        <a href="#">Mapa</a>
+        <a href="#">Alertas</a>
+        <a href="#">Ajustes</a>
+    </nav>
+</body>
+</html>
